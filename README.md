@@ -11,3 +11,6 @@ Html
 <a href="https://t.me/username">Купити</a>
 </body>
 </html>
+html>:
+html
+<html lang="uk">
