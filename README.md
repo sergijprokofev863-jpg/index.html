@@ -8,7 +8,7 @@ Html
 <body>
 <h1>Всё для дома</h1>
 <p>Замовлення в Telegram</p>
-<a href="https://t.me/username">Купити</a>
+<a href="https://t.me/prokofiev_x">Купити</a>
 </body>
 </html>
 html>:
